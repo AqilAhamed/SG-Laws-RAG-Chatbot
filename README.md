@@ -1,4 +1,4 @@
-# SG Laws RAG — Singapore Legal Assistant
+# SG Laws RAG: Singapore Legal Assistant
 
 A production-style Retrieval-Augmented Generation (RAG) chatbot that lets you ask natural
 language questions about Singapore statutes and legislation. Built on FastAPI, ChromaDB,
