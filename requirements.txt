@@ -1,0 +1,29 @@
+# ─── Core RAG stack ───────────────────────────────────────────────────
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+langchain-huggingface>=0.0.3
+langchain-chroma>=0.1.2
+langchain-text-splitters>=0.2.0
+
+# ─── Vector database (persistent, queryable) ──────────────────────────
+chromadb>=0.5.0
+
+# ─── Embedding model + cross-encoder reranker (local, no API key) ─────
+sentence-transformers>=3.0.0
+
+# ─── LLM backends (use ONE — see .env.example) ────────────────────────
+langchain-ollama>=0.1.0        # Option A: local Ollama (free, default)
+# langchain-openai>=0.1.0      # Option B: uncomment for OpenAI
+
+# ─── Web server ───────────────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+
+# ─── Scraper ──────────────────────────────────────────────────────────
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# ─── Utilities ────────────────────────────────────────────────────────
+python-dotenv>=1.0.0
+pydantic>=2.0.0
